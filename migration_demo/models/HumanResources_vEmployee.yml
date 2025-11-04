@@ -1,0 +1,5 @@
+version: 2
+models:
+  - name: HumanResources_vEmployee
+    description: Auto-generated from MSSQL view
+    tests: []

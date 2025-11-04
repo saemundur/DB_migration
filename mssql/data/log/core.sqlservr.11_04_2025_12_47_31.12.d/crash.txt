@@ -1,0 +1,30 @@
+This program has encountered a fatal error and cannot continue running at Tue Nov  4 12:47:24 2025
+The following diagnostic information is available:
+
+         Reason: 0x00000006
+        Message: Termination of \SystemRoot\system32\AppLoader.exe was due to fatal error 0xC0000001
+        Address: 0x3fff97e6a868
+    Stack Trace:
+                 file://package6/windows/system32/sqlpal.dll+0x0000000000209C12
+                 file://package6/windows/system32/sqlpal.dll+0x0000000000208156
+                 file://package6/windows/system32/sqlpal.dll+0x000000000026A9D0
+                 file://package6/windows/system32/sqlpal.dll+0x000000000026A868
+                 file://package6/windows/system32/sqlpal.dll+0x0000000000269296
+                 file://package6/windows/system32/sqlpal.dll+0x0000000000201F6E
+                 file://package6/windows/system32/sqlpal.dll+0x00000000003A02FB
+                 file:///windows/system32/ntdll.dll+0x00000000000F64AF
+                 file:///windows/system32/AppLoader.exe+0x0000000000002ED7
+                 file:///windows/system32/AppLoader.exe+0x000000000000301D
+                 file:///windows/system32/AppLoader.exe+0x000000000000303D
+                 file:///windows/system32/AppLoader.exe+0x000000000000A378
+                 file:///Windows/SYSTEM32/KERNEL32.DLL+0x0000000000017AF4
+                 file:///windows/system32/ntdll.dll+0x00000000000244A1
+        Process: 12 - sqlservr
+         Thread: 62 (application thread 0xc4)
+    Instance Id: 00cee8d0-46fe-4102-b3fc-30ff18f76099
+       Crash Id: 0dd31389-3851-41d9-823f-a984f35dd70c
+    Build stamp: d7bafc6b0e42778633d72e5ac92bd37cabb7a668e87cd9af1a1e19fd0c89f66d
+   Distribution: Ubuntu 22.04.5 LTS
+     Processors: 8
+   Total Memory: 8199884800 bytes
+      Timestamp: Tue Nov  4 12:47:24 2025

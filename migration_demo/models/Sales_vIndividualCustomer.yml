@@ -1,0 +1,5 @@
+version: 2
+models:
+  - name: Sales_vIndividualCustomer
+    description: Auto-generated from MSSQL view
+    tests: []

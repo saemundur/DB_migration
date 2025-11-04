@@ -1,0 +1,25 @@
+sqlservr
+  Version 16.0.4215.2
+  Build ID d7bafc6b0e42778633d72e5ac92bd37cabb7a668e87cd9af1a1e19fd0c89f66d
+  Build Type release
+  Git Version 2164866
+  Built at Fri Aug 15 01:29:59 GMT 2025
+
+PAL
+  Build ID 26c31e1d7c578953d2708a9d49fa6641d309baa7ace49986fc8bbce46cc73256
+  Build Type release
+  Git Version b263c9a
+  Built at Fri Aug 15 01:16:57 GMT 2025
+
+Packages
+  system.security                         mssql-16.0.4215.2_2_official-release
+  system.tzdb                             mssql-16.0.4215.2_2_official-release
+  system.certificates                     mssql-16.0.4215.2_2_official-release
+  system.netfx                            4.7.0.0.202406173
+  system                                  mssql-16.0.4215.2_2_official-release
+  sqlagent                                16.0.4215.2
+  system.wmi                              10.0.17763.5820.202406173
+  sqlconnector                            16.0.4215.2
+  system.common                           10.0.17763.5820.202406173
+  sqlservr                                16.0.4215.2
+  secforwarderxplat                       16.0.4215.2

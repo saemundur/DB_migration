@@ -1,0 +1,4532 @@
+{
+  "tables": [
+    {
+      "schema": "dbo",
+      "table": "AWBuildVersion",
+      "column": "SystemInformationID",
+      "type": "tinyint"
+    },
+    {
+      "schema": "dbo",
+      "table": "AWBuildVersion",
+      "column": "Database Version",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "dbo",
+      "table": "AWBuildVersion",
+      "column": "VersionDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "dbo",
+      "table": "AWBuildVersion",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "dbo",
+      "table": "DatabaseLog",
+      "column": "DatabaseLogID",
+      "type": "int"
+    },
+    {
+      "schema": "dbo",
+      "table": "DatabaseLog",
+      "column": "PostTime",
+      "type": "datetime"
+    },
+    {
+      "schema": "dbo",
+      "table": "DatabaseLog",
+      "column": "DatabaseUser",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "dbo",
+      "table": "DatabaseLog",
+      "column": "Event",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "dbo",
+      "table": "DatabaseLog",
+      "column": "Schema",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "dbo",
+      "table": "DatabaseLog",
+      "column": "Object",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "dbo",
+      "table": "DatabaseLog",
+      "column": "TSQL",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "dbo",
+      "table": "DatabaseLog",
+      "column": "XmlEvent",
+      "type": "xml"
+    },
+    {
+      "schema": "dbo",
+      "table": "ErrorLog",
+      "column": "ErrorLogID",
+      "type": "int"
+    },
+    {
+      "schema": "dbo",
+      "table": "ErrorLog",
+      "column": "ErrorTime",
+      "type": "datetime"
+    },
+    {
+      "schema": "dbo",
+      "table": "ErrorLog",
+      "column": "UserName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "dbo",
+      "table": "ErrorLog",
+      "column": "ErrorNumber",
+      "type": "int"
+    },
+    {
+      "schema": "dbo",
+      "table": "ErrorLog",
+      "column": "ErrorSeverity",
+      "type": "int"
+    },
+    {
+      "schema": "dbo",
+      "table": "ErrorLog",
+      "column": "ErrorState",
+      "type": "int"
+    },
+    {
+      "schema": "dbo",
+      "table": "ErrorLog",
+      "column": "ErrorProcedure",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "dbo",
+      "table": "ErrorLog",
+      "column": "ErrorLine",
+      "type": "int"
+    },
+    {
+      "schema": "dbo",
+      "table": "ErrorLog",
+      "column": "ErrorMessage",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Department",
+      "column": "DepartmentID",
+      "type": "smallint"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Department",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Department",
+      "column": "GroupName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Department",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Employee",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Employee",
+      "column": "NationalIDNumber",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Employee",
+      "column": "LoginID",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Employee",
+      "column": "OrganizationNode",
+      "type": "hierarchyid"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Employee",
+      "column": "OrganizationLevel",
+      "type": "smallint"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Employee",
+      "column": "JobTitle",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Employee",
+      "column": "BirthDate",
+      "type": "date"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Employee",
+      "column": "MaritalStatus",
+      "type": "nchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Employee",
+      "column": "Gender",
+      "type": "nchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Employee",
+      "column": "HireDate",
+      "type": "date"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Employee",
+      "column": "SalariedFlag",
+      "type": "bit"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Employee",
+      "column": "VacationHours",
+      "type": "smallint"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Employee",
+      "column": "SickLeaveHours",
+      "type": "smallint"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Employee",
+      "column": "CurrentFlag",
+      "type": "bit"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Employee",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Employee",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "EmployeeDepartmentHistory",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "EmployeeDepartmentHistory",
+      "column": "DepartmentID",
+      "type": "smallint"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "EmployeeDepartmentHistory",
+      "column": "ShiftID",
+      "type": "tinyint"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "EmployeeDepartmentHistory",
+      "column": "StartDate",
+      "type": "date"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "EmployeeDepartmentHistory",
+      "column": "EndDate",
+      "type": "date"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "EmployeeDepartmentHistory",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "EmployeePayHistory",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "EmployeePayHistory",
+      "column": "RateChangeDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "EmployeePayHistory",
+      "column": "Rate",
+      "type": "money"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "EmployeePayHistory",
+      "column": "PayFrequency",
+      "type": "tinyint"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "EmployeePayHistory",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "JobCandidate",
+      "column": "JobCandidateID",
+      "type": "int"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "JobCandidate",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "JobCandidate",
+      "column": "Resume",
+      "type": "xml"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "JobCandidate",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Shift",
+      "column": "ShiftID",
+      "type": "tinyint"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Shift",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Shift",
+      "column": "StartTime",
+      "type": "time"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Shift",
+      "column": "EndTime",
+      "type": "time"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "Shift",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "Title",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "FirstName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "MiddleName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "LastName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "Suffix",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "JobTitle",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "PhoneNumber",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "PhoneNumberType",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "EmailAddress",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "EmailPromotion",
+      "type": "int"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "AddressLine1",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "AddressLine2",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "City",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "StateProvinceName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "PostalCode",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "CountryRegionName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployee",
+      "column": "AdditionalContactInfo",
+      "type": "xml"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartment",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartment",
+      "column": "Title",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartment",
+      "column": "FirstName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartment",
+      "column": "MiddleName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartment",
+      "column": "LastName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartment",
+      "column": "Suffix",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartment",
+      "column": "JobTitle",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartment",
+      "column": "Department",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartment",
+      "column": "GroupName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartment",
+      "column": "StartDate",
+      "type": "date"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartmentHistory",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartmentHistory",
+      "column": "Title",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartmentHistory",
+      "column": "FirstName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartmentHistory",
+      "column": "MiddleName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartmentHistory",
+      "column": "LastName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartmentHistory",
+      "column": "Suffix",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartmentHistory",
+      "column": "Shift",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartmentHistory",
+      "column": "Department",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartmentHistory",
+      "column": "GroupName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartmentHistory",
+      "column": "StartDate",
+      "type": "date"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vEmployeeDepartmentHistory",
+      "column": "EndDate",
+      "type": "date"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidate",
+      "column": "JobCandidateID",
+      "type": "int"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidate",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidate",
+      "column": "Name.Prefix",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidate",
+      "column": "Name.First",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidate",
+      "column": "Name.Middle",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidate",
+      "column": "Name.Last",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidate",
+      "column": "Name.Suffix",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidate",
+      "column": "Skills",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidate",
+      "column": "Addr.Type",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidate",
+      "column": "Addr.Loc.CountryRegion",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidate",
+      "column": "Addr.Loc.State",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidate",
+      "column": "Addr.Loc.City",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidate",
+      "column": "Addr.PostalCode",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidate",
+      "column": "EMail",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidate",
+      "column": "WebSite",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidate",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEducation",
+      "column": "JobCandidateID",
+      "type": "int"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEducation",
+      "column": "Edu.Level",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEducation",
+      "column": "Edu.StartDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEducation",
+      "column": "Edu.EndDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEducation",
+      "column": "Edu.Degree",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEducation",
+      "column": "Edu.Major",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEducation",
+      "column": "Edu.Minor",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEducation",
+      "column": "Edu.GPA",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEducation",
+      "column": "Edu.GPAScale",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEducation",
+      "column": "Edu.School",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEducation",
+      "column": "Edu.Loc.CountryRegion",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEducation",
+      "column": "Edu.Loc.State",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEducation",
+      "column": "Edu.Loc.City",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEmployment",
+      "column": "JobCandidateID",
+      "type": "int"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEmployment",
+      "column": "Emp.StartDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEmployment",
+      "column": "Emp.EndDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEmployment",
+      "column": "Emp.OrgName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEmployment",
+      "column": "Emp.JobTitle",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEmployment",
+      "column": "Emp.Responsibility",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEmployment",
+      "column": "Emp.FunctionCategory",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEmployment",
+      "column": "Emp.IndustryCategory",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEmployment",
+      "column": "Emp.Loc.CountryRegion",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEmployment",
+      "column": "Emp.Loc.State",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "HumanResources",
+      "table": "vJobCandidateEmployment",
+      "column": "Emp.Loc.City",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "Address",
+      "column": "AddressID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "Address",
+      "column": "AddressLine1",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "Address",
+      "column": "AddressLine2",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "Address",
+      "column": "City",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "Address",
+      "column": "StateProvinceID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "Address",
+      "column": "PostalCode",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "Address",
+      "column": "SpatialLocation",
+      "type": "geography"
+    },
+    {
+      "schema": "Person",
+      "table": "Address",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Person",
+      "table": "Address",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Person",
+      "table": "AddressType",
+      "column": "AddressTypeID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "AddressType",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "AddressType",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Person",
+      "table": "AddressType",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Person",
+      "table": "BusinessEntity",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "BusinessEntity",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Person",
+      "table": "BusinessEntity",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Person",
+      "table": "BusinessEntityAddress",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "BusinessEntityAddress",
+      "column": "AddressID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "BusinessEntityAddress",
+      "column": "AddressTypeID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "BusinessEntityAddress",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Person",
+      "table": "BusinessEntityAddress",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Person",
+      "table": "BusinessEntityContact",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "BusinessEntityContact",
+      "column": "PersonID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "BusinessEntityContact",
+      "column": "ContactTypeID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "BusinessEntityContact",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Person",
+      "table": "BusinessEntityContact",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Person",
+      "table": "ContactType",
+      "column": "ContactTypeID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "ContactType",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "ContactType",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Person",
+      "table": "CountryRegion",
+      "column": "CountryRegionCode",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "CountryRegion",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "CountryRegion",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Person",
+      "table": "EmailAddress",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "EmailAddress",
+      "column": "EmailAddressID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "EmailAddress",
+      "column": "EmailAddress",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "EmailAddress",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Person",
+      "table": "EmailAddress",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Person",
+      "table": "Password",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "Password",
+      "column": "PasswordHash",
+      "type": "varchar"
+    },
+    {
+      "schema": "Person",
+      "table": "Password",
+      "column": "PasswordSalt",
+      "type": "varchar"
+    },
+    {
+      "schema": "Person",
+      "table": "Password",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Person",
+      "table": "Password",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Person",
+      "table": "Person",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "Person",
+      "column": "PersonType",
+      "type": "nchar"
+    },
+    {
+      "schema": "Person",
+      "table": "Person",
+      "column": "NameStyle",
+      "type": "bit"
+    },
+    {
+      "schema": "Person",
+      "table": "Person",
+      "column": "Title",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "Person",
+      "column": "FirstName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "Person",
+      "column": "MiddleName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "Person",
+      "column": "LastName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "Person",
+      "column": "Suffix",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "Person",
+      "column": "EmailPromotion",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "Person",
+      "column": "AdditionalContactInfo",
+      "type": "xml"
+    },
+    {
+      "schema": "Person",
+      "table": "Person",
+      "column": "Demographics",
+      "type": "xml"
+    },
+    {
+      "schema": "Person",
+      "table": "Person",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Person",
+      "table": "Person",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Person",
+      "table": "PersonPhone",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "PersonPhone",
+      "column": "PhoneNumber",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "PersonPhone",
+      "column": "PhoneNumberTypeID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "PersonPhone",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Person",
+      "table": "PhoneNumberType",
+      "column": "PhoneNumberTypeID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "PhoneNumberType",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "PhoneNumberType",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Person",
+      "table": "StateProvince",
+      "column": "StateProvinceID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "StateProvince",
+      "column": "StateProvinceCode",
+      "type": "nchar"
+    },
+    {
+      "schema": "Person",
+      "table": "StateProvince",
+      "column": "CountryRegionCode",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "StateProvince",
+      "column": "IsOnlyStateProvinceFlag",
+      "type": "bit"
+    },
+    {
+      "schema": "Person",
+      "table": "StateProvince",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "StateProvince",
+      "column": "TerritoryID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "StateProvince",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Person",
+      "table": "StateProvince",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "FirstName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "MiddleName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "LastName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "TelephoneNumber",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "TelephoneSpecialInstructions",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "Street",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "City",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "StateProvince",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "PostalCode",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "CountryRegion",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "HomeAddressSpecialInstructions",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "EMailAddress",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "EMailSpecialInstructions",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "EMailTelephoneNumber",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Person",
+      "table": "vAdditionalContactInfo",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Person",
+      "table": "vStateProvinceCountryRegion",
+      "column": "StateProvinceID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "vStateProvinceCountryRegion",
+      "column": "StateProvinceCode",
+      "type": "nchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vStateProvinceCountryRegion",
+      "column": "IsOnlyStateProvinceFlag",
+      "type": "bit"
+    },
+    {
+      "schema": "Person",
+      "table": "vStateProvinceCountryRegion",
+      "column": "StateProvinceName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vStateProvinceCountryRegion",
+      "column": "TerritoryID",
+      "type": "int"
+    },
+    {
+      "schema": "Person",
+      "table": "vStateProvinceCountryRegion",
+      "column": "CountryRegionCode",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Person",
+      "table": "vStateProvinceCountryRegion",
+      "column": "CountryRegionName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "BillOfMaterials",
+      "column": "BillOfMaterialsID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "BillOfMaterials",
+      "column": "ProductAssemblyID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "BillOfMaterials",
+      "column": "ComponentID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "BillOfMaterials",
+      "column": "StartDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "BillOfMaterials",
+      "column": "EndDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "BillOfMaterials",
+      "column": "UnitMeasureCode",
+      "type": "nchar"
+    },
+    {
+      "schema": "Production",
+      "table": "BillOfMaterials",
+      "column": "BOMLevel",
+      "type": "smallint"
+    },
+    {
+      "schema": "Production",
+      "table": "BillOfMaterials",
+      "column": "PerAssemblyQty",
+      "type": "decimal"
+    },
+    {
+      "schema": "Production",
+      "table": "BillOfMaterials",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "Culture",
+      "column": "CultureID",
+      "type": "nchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Culture",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Culture",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "Document",
+      "column": "DocumentNode",
+      "type": "hierarchyid"
+    },
+    {
+      "schema": "Production",
+      "table": "Document",
+      "column": "DocumentLevel",
+      "type": "smallint"
+    },
+    {
+      "schema": "Production",
+      "table": "Document",
+      "column": "Title",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Document",
+      "column": "Owner",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "Document",
+      "column": "FolderFlag",
+      "type": "bit"
+    },
+    {
+      "schema": "Production",
+      "table": "Document",
+      "column": "FileName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Document",
+      "column": "FileExtension",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Document",
+      "column": "Revision",
+      "type": "nchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Document",
+      "column": "ChangeNumber",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "Document",
+      "column": "Status",
+      "type": "tinyint"
+    },
+    {
+      "schema": "Production",
+      "table": "Document",
+      "column": "DocumentSummary",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Document",
+      "column": "Document",
+      "type": "varbinary"
+    },
+    {
+      "schema": "Production",
+      "table": "Document",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Production",
+      "table": "Document",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "Illustration",
+      "column": "IllustrationID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "Illustration",
+      "column": "Diagram",
+      "type": "xml"
+    },
+    {
+      "schema": "Production",
+      "table": "Illustration",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "Location",
+      "column": "LocationID",
+      "type": "smallint"
+    },
+    {
+      "schema": "Production",
+      "table": "Location",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Location",
+      "column": "CostRate",
+      "type": "smallmoney"
+    },
+    {
+      "schema": "Production",
+      "table": "Location",
+      "column": "Availability",
+      "type": "decimal"
+    },
+    {
+      "schema": "Production",
+      "table": "Location",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "ProductNumber",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "MakeFlag",
+      "type": "bit"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "FinishedGoodsFlag",
+      "type": "bit"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "Color",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "SafetyStockLevel",
+      "type": "smallint"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "ReorderPoint",
+      "type": "smallint"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "StandardCost",
+      "type": "money"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "ListPrice",
+      "type": "money"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "Size",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "SizeUnitMeasureCode",
+      "type": "nchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "WeightUnitMeasureCode",
+      "type": "nchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "Weight",
+      "type": "decimal"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "DaysToManufacture",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "ProductLine",
+      "type": "nchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "Class",
+      "type": "nchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "Style",
+      "type": "nchar"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "ProductSubcategoryID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "ProductModelID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "SellStartDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "SellEndDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "DiscontinuedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Production",
+      "table": "Product",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductCategory",
+      "column": "ProductCategoryID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductCategory",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductCategory",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductCategory",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductCostHistory",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductCostHistory",
+      "column": "StartDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductCostHistory",
+      "column": "EndDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductCostHistory",
+      "column": "StandardCost",
+      "type": "money"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductCostHistory",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductDescription",
+      "column": "ProductDescriptionID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductDescription",
+      "column": "Description",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductDescription",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductDescription",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductDocument",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductDocument",
+      "column": "DocumentNode",
+      "type": "hierarchyid"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductDocument",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductInventory",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductInventory",
+      "column": "LocationID",
+      "type": "smallint"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductInventory",
+      "column": "Shelf",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductInventory",
+      "column": "Bin",
+      "type": "tinyint"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductInventory",
+      "column": "Quantity",
+      "type": "smallint"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductInventory",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductInventory",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductListPriceHistory",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductListPriceHistory",
+      "column": "StartDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductListPriceHistory",
+      "column": "EndDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductListPriceHistory",
+      "column": "ListPrice",
+      "type": "money"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductListPriceHistory",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductModel",
+      "column": "ProductModelID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductModel",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductModel",
+      "column": "CatalogDescription",
+      "type": "xml"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductModel",
+      "column": "Instructions",
+      "type": "xml"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductModel",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductModel",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductModelIllustration",
+      "column": "ProductModelID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductModelIllustration",
+      "column": "IllustrationID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductModelIllustration",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductModelProductDescriptionCulture",
+      "column": "ProductModelID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductModelProductDescriptionCulture",
+      "column": "ProductDescriptionID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductModelProductDescriptionCulture",
+      "column": "CultureID",
+      "type": "nchar"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductModelProductDescriptionCulture",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductPhoto",
+      "column": "ProductPhotoID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductPhoto",
+      "column": "ThumbNailPhoto",
+      "type": "varbinary"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductPhoto",
+      "column": "ThumbnailPhotoFileName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductPhoto",
+      "column": "LargePhoto",
+      "type": "varbinary"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductPhoto",
+      "column": "LargePhotoFileName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductPhoto",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductProductPhoto",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductProductPhoto",
+      "column": "ProductPhotoID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductProductPhoto",
+      "column": "Primary",
+      "type": "bit"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductProductPhoto",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductReview",
+      "column": "ProductReviewID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductReview",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductReview",
+      "column": "ReviewerName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductReview",
+      "column": "ReviewDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductReview",
+      "column": "EmailAddress",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductReview",
+      "column": "Rating",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductReview",
+      "column": "Comments",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductReview",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductSubcategory",
+      "column": "ProductSubcategoryID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductSubcategory",
+      "column": "ProductCategoryID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductSubcategory",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductSubcategory",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Production",
+      "table": "ProductSubcategory",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "ScrapReason",
+      "column": "ScrapReasonID",
+      "type": "smallint"
+    },
+    {
+      "schema": "Production",
+      "table": "ScrapReason",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "ScrapReason",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistory",
+      "column": "TransactionID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistory",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistory",
+      "column": "ReferenceOrderID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistory",
+      "column": "ReferenceOrderLineID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistory",
+      "column": "TransactionDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistory",
+      "column": "TransactionType",
+      "type": "nchar"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistory",
+      "column": "Quantity",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistory",
+      "column": "ActualCost",
+      "type": "money"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistory",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistoryArchive",
+      "column": "TransactionID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistoryArchive",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistoryArchive",
+      "column": "ReferenceOrderID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistoryArchive",
+      "column": "ReferenceOrderLineID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistoryArchive",
+      "column": "TransactionDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistoryArchive",
+      "column": "TransactionType",
+      "type": "nchar"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistoryArchive",
+      "column": "Quantity",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistoryArchive",
+      "column": "ActualCost",
+      "type": "money"
+    },
+    {
+      "schema": "Production",
+      "table": "TransactionHistoryArchive",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "UnitMeasure",
+      "column": "UnitMeasureCode",
+      "type": "nchar"
+    },
+    {
+      "schema": "Production",
+      "table": "UnitMeasure",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "UnitMeasure",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductAndDescription",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductAndDescription",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductAndDescription",
+      "column": "ProductModel",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductAndDescription",
+      "column": "CultureID",
+      "type": "nchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductAndDescription",
+      "column": "Description",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "ProductModelID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "Summary",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "Manufacturer",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "Copyright",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "ProductURL",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "WarrantyPeriod",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "WarrantyDescription",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "NoOfYears",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "MaintenanceDescription",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "Wheel",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "Saddle",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "Pedal",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "BikeFrame",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "Crankset",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "PictureAngle",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "PictureSize",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "ProductPhotoID",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "Material",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "Color",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "ProductLine",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "Style",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "RiderExperience",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelCatalogDescription",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelInstructions",
+      "column": "ProductModelID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelInstructions",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelInstructions",
+      "column": "Instructions",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelInstructions",
+      "column": "LocationID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelInstructions",
+      "column": "SetupHours",
+      "type": "decimal"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelInstructions",
+      "column": "MachineHours",
+      "type": "decimal"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelInstructions",
+      "column": "LaborHours",
+      "type": "decimal"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelInstructions",
+      "column": "LotSize",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelInstructions",
+      "column": "Step",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelInstructions",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Production",
+      "table": "vProductModelInstructions",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrder",
+      "column": "WorkOrderID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrder",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrder",
+      "column": "OrderQty",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrder",
+      "column": "StockedQty",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrder",
+      "column": "ScrappedQty",
+      "type": "smallint"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrder",
+      "column": "StartDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrder",
+      "column": "EndDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrder",
+      "column": "DueDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrder",
+      "column": "ScrapReasonID",
+      "type": "smallint"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrder",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrderRouting",
+      "column": "WorkOrderID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrderRouting",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrderRouting",
+      "column": "OperationSequence",
+      "type": "smallint"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrderRouting",
+      "column": "LocationID",
+      "type": "smallint"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrderRouting",
+      "column": "ScheduledStartDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrderRouting",
+      "column": "ScheduledEndDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrderRouting",
+      "column": "ActualStartDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrderRouting",
+      "column": "ActualEndDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrderRouting",
+      "column": "ActualResourceHrs",
+      "type": "decimal"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrderRouting",
+      "column": "PlannedCost",
+      "type": "money"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrderRouting",
+      "column": "ActualCost",
+      "type": "money"
+    },
+    {
+      "schema": "Production",
+      "table": "WorkOrderRouting",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ProductVendor",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ProductVendor",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ProductVendor",
+      "column": "AverageLeadTime",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ProductVendor",
+      "column": "StandardPrice",
+      "type": "money"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ProductVendor",
+      "column": "LastReceiptCost",
+      "type": "money"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ProductVendor",
+      "column": "LastReceiptDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ProductVendor",
+      "column": "MinOrderQty",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ProductVendor",
+      "column": "MaxOrderQty",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ProductVendor",
+      "column": "OnOrderQty",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ProductVendor",
+      "column": "UnitMeasureCode",
+      "type": "nchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ProductVendor",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderDetail",
+      "column": "PurchaseOrderID",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderDetail",
+      "column": "PurchaseOrderDetailID",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderDetail",
+      "column": "DueDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderDetail",
+      "column": "OrderQty",
+      "type": "smallint"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderDetail",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderDetail",
+      "column": "UnitPrice",
+      "type": "money"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderDetail",
+      "column": "LineTotal",
+      "type": "money"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderDetail",
+      "column": "ReceivedQty",
+      "type": "decimal"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderDetail",
+      "column": "RejectedQty",
+      "type": "decimal"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderDetail",
+      "column": "StockedQty",
+      "type": "decimal"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderDetail",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderHeader",
+      "column": "PurchaseOrderID",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderHeader",
+      "column": "RevisionNumber",
+      "type": "tinyint"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderHeader",
+      "column": "Status",
+      "type": "tinyint"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderHeader",
+      "column": "EmployeeID",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderHeader",
+      "column": "VendorID",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderHeader",
+      "column": "ShipMethodID",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderHeader",
+      "column": "OrderDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderHeader",
+      "column": "ShipDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderHeader",
+      "column": "SubTotal",
+      "type": "money"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderHeader",
+      "column": "TaxAmt",
+      "type": "money"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderHeader",
+      "column": "Freight",
+      "type": "money"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderHeader",
+      "column": "TotalDue",
+      "type": "money"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "PurchaseOrderHeader",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ShipMethod",
+      "column": "ShipMethodID",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ShipMethod",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ShipMethod",
+      "column": "ShipBase",
+      "type": "money"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ShipMethod",
+      "column": "ShipRate",
+      "type": "money"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ShipMethod",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "ShipMethod",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "Vendor",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "Vendor",
+      "column": "AccountNumber",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "Vendor",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "Vendor",
+      "column": "CreditRating",
+      "type": "tinyint"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "Vendor",
+      "column": "PreferredVendorStatus",
+      "type": "bit"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "Vendor",
+      "column": "ActiveFlag",
+      "type": "bit"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "Vendor",
+      "column": "PurchasingWebServiceURL",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "Vendor",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithAddresses",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithAddresses",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithAddresses",
+      "column": "AddressType",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithAddresses",
+      "column": "AddressLine1",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithAddresses",
+      "column": "AddressLine2",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithAddresses",
+      "column": "City",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithAddresses",
+      "column": "StateProvinceName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithAddresses",
+      "column": "PostalCode",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithAddresses",
+      "column": "CountryRegionName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithContacts",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithContacts",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithContacts",
+      "column": "ContactType",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithContacts",
+      "column": "Title",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithContacts",
+      "column": "FirstName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithContacts",
+      "column": "MiddleName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithContacts",
+      "column": "LastName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithContacts",
+      "column": "Suffix",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithContacts",
+      "column": "PhoneNumber",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithContacts",
+      "column": "PhoneNumberType",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithContacts",
+      "column": "EmailAddress",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Purchasing",
+      "table": "vVendorWithContacts",
+      "column": "EmailPromotion",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "CountryRegionCurrency",
+      "column": "CountryRegionCode",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "CountryRegionCurrency",
+      "column": "CurrencyCode",
+      "type": "nchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "CountryRegionCurrency",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "CreditCard",
+      "column": "CreditCardID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "CreditCard",
+      "column": "CardType",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "CreditCard",
+      "column": "CardNumber",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "CreditCard",
+      "column": "ExpMonth",
+      "type": "tinyint"
+    },
+    {
+      "schema": "Sales",
+      "table": "CreditCard",
+      "column": "ExpYear",
+      "type": "smallint"
+    },
+    {
+      "schema": "Sales",
+      "table": "CreditCard",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "Currency",
+      "column": "CurrencyCode",
+      "type": "nchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "Currency",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "Currency",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "CurrencyRate",
+      "column": "CurrencyRateID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "CurrencyRate",
+      "column": "CurrencyRateDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "CurrencyRate",
+      "column": "FromCurrencyCode",
+      "type": "nchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "CurrencyRate",
+      "column": "ToCurrencyCode",
+      "type": "nchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "CurrencyRate",
+      "column": "AverageRate",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "CurrencyRate",
+      "column": "EndOfDayRate",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "CurrencyRate",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "Customer",
+      "column": "CustomerID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "Customer",
+      "column": "PersonID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "Customer",
+      "column": "StoreID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "Customer",
+      "column": "TerritoryID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "Customer",
+      "column": "AccountNumber",
+      "type": "varchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "Customer",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Sales",
+      "table": "Customer",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "PersonCreditCard",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "PersonCreditCard",
+      "column": "CreditCardID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "PersonCreditCard",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderDetail",
+      "column": "SalesOrderID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderDetail",
+      "column": "SalesOrderDetailID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderDetail",
+      "column": "CarrierTrackingNumber",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderDetail",
+      "column": "OrderQty",
+      "type": "smallint"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderDetail",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderDetail",
+      "column": "SpecialOfferID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderDetail",
+      "column": "UnitPrice",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderDetail",
+      "column": "UnitPriceDiscount",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderDetail",
+      "column": "LineTotal",
+      "type": "numeric"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderDetail",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderDetail",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "SalesOrderID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "RevisionNumber",
+      "type": "tinyint"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "OrderDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "DueDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "ShipDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "Status",
+      "type": "tinyint"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "OnlineOrderFlag",
+      "type": "bit"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "SalesOrderNumber",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "PurchaseOrderNumber",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "AccountNumber",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "CustomerID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "SalesPersonID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "TerritoryID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "BillToAddressID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "ShipToAddressID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "ShipMethodID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "CreditCardID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "CreditCardApprovalCode",
+      "type": "varchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "CurrencyRateID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "SubTotal",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "TaxAmt",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "Freight",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "TotalDue",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "Comment",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeader",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeaderSalesReason",
+      "column": "SalesOrderID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeaderSalesReason",
+      "column": "SalesReasonID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesOrderHeaderSalesReason",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesPerson",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesPerson",
+      "column": "TerritoryID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesPerson",
+      "column": "SalesQuota",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesPerson",
+      "column": "Bonus",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesPerson",
+      "column": "CommissionPct",
+      "type": "smallmoney"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesPerson",
+      "column": "SalesYTD",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesPerson",
+      "column": "SalesLastYear",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesPerson",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesPerson",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesPersonQuotaHistory",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesPersonQuotaHistory",
+      "column": "QuotaDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesPersonQuotaHistory",
+      "column": "SalesQuota",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesPersonQuotaHistory",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesPersonQuotaHistory",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesReason",
+      "column": "SalesReasonID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesReason",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesReason",
+      "column": "ReasonType",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesReason",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTaxRate",
+      "column": "SalesTaxRateID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTaxRate",
+      "column": "StateProvinceID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTaxRate",
+      "column": "TaxType",
+      "type": "tinyint"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTaxRate",
+      "column": "TaxRate",
+      "type": "smallmoney"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTaxRate",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTaxRate",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTaxRate",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTerritory",
+      "column": "TerritoryID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTerritory",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTerritory",
+      "column": "CountryRegionCode",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTerritory",
+      "column": "Group",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTerritory",
+      "column": "SalesYTD",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTerritory",
+      "column": "SalesLastYear",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTerritory",
+      "column": "CostYTD",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTerritory",
+      "column": "CostLastYear",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTerritory",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTerritory",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTerritoryHistory",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTerritoryHistory",
+      "column": "TerritoryID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTerritoryHistory",
+      "column": "StartDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTerritoryHistory",
+      "column": "EndDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTerritoryHistory",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Sales",
+      "table": "SalesTerritoryHistory",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "ShoppingCartItem",
+      "column": "ShoppingCartItemID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "ShoppingCartItem",
+      "column": "ShoppingCartID",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "ShoppingCartItem",
+      "column": "Quantity",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "ShoppingCartItem",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "ShoppingCartItem",
+      "column": "DateCreated",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "ShoppingCartItem",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SpecialOffer",
+      "column": "SpecialOfferID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SpecialOffer",
+      "column": "Description",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "SpecialOffer",
+      "column": "DiscountPct",
+      "type": "smallmoney"
+    },
+    {
+      "schema": "Sales",
+      "table": "SpecialOffer",
+      "column": "Type",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "SpecialOffer",
+      "column": "Category",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "SpecialOffer",
+      "column": "StartDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SpecialOffer",
+      "column": "EndDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SpecialOffer",
+      "column": "MinQty",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SpecialOffer",
+      "column": "MaxQty",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SpecialOffer",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Sales",
+      "table": "SpecialOffer",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "SpecialOfferProduct",
+      "column": "SpecialOfferID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SpecialOfferProduct",
+      "column": "ProductID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "SpecialOfferProduct",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Sales",
+      "table": "SpecialOfferProduct",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "Store",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "Store",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "Store",
+      "column": "SalesPersonID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "Store",
+      "column": "Demographics",
+      "type": "xml"
+    },
+    {
+      "schema": "Sales",
+      "table": "Store",
+      "column": "rowguid",
+      "type": "uniqueidentifier"
+    },
+    {
+      "schema": "Sales",
+      "table": "Store",
+      "column": "ModifiedDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "Title",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "FirstName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "MiddleName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "LastName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "Suffix",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "PhoneNumber",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "PhoneNumberType",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "EmailAddress",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "EmailPromotion",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "AddressType",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "AddressLine1",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "AddressLine2",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "City",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "StateProvinceName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "PostalCode",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "CountryRegionName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vIndividualCustomer",
+      "column": "Demographics",
+      "type": "xml"
+    },
+    {
+      "schema": "Sales",
+      "table": "vPersonDemographics",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "vPersonDemographics",
+      "column": "TotalPurchaseYTD",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "vPersonDemographics",
+      "column": "DateFirstPurchase",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "vPersonDemographics",
+      "column": "BirthDate",
+      "type": "datetime"
+    },
+    {
+      "schema": "Sales",
+      "table": "vPersonDemographics",
+      "column": "MaritalStatus",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vPersonDemographics",
+      "column": "YearlyIncome",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vPersonDemographics",
+      "column": "Gender",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vPersonDemographics",
+      "column": "TotalChildren",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "vPersonDemographics",
+      "column": "NumberChildrenAtHome",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "vPersonDemographics",
+      "column": "Education",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vPersonDemographics",
+      "column": "Occupation",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vPersonDemographics",
+      "column": "HomeOwnerFlag",
+      "type": "bit"
+    },
+    {
+      "schema": "Sales",
+      "table": "vPersonDemographics",
+      "column": "NumberCarsOwned",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "Title",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "FirstName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "MiddleName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "LastName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "Suffix",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "JobTitle",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "PhoneNumber",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "PhoneNumberType",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "EmailAddress",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "EmailPromotion",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "AddressLine1",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "AddressLine2",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "City",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "StateProvinceName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "PostalCode",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "CountryRegionName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "TerritoryName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "TerritoryGroup",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "SalesQuota",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "SalesYTD",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPerson",
+      "column": "SalesLastYear",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPersonSalesByFiscalYears",
+      "column": "SalesPersonID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPersonSalesByFiscalYears",
+      "column": "FullName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPersonSalesByFiscalYears",
+      "column": "JobTitle",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPersonSalesByFiscalYears",
+      "column": "SalesTerritory",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPersonSalesByFiscalYears",
+      "column": "2002",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPersonSalesByFiscalYears",
+      "column": "2003",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "vSalesPersonSalesByFiscalYears",
+      "column": "2004",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithAddresses",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithAddresses",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithAddresses",
+      "column": "AddressType",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithAddresses",
+      "column": "AddressLine1",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithAddresses",
+      "column": "AddressLine2",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithAddresses",
+      "column": "City",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithAddresses",
+      "column": "StateProvinceName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithAddresses",
+      "column": "PostalCode",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithAddresses",
+      "column": "CountryRegionName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithContacts",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithContacts",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithContacts",
+      "column": "ContactType",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithContacts",
+      "column": "Title",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithContacts",
+      "column": "FirstName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithContacts",
+      "column": "MiddleName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithContacts",
+      "column": "LastName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithContacts",
+      "column": "Suffix",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithContacts",
+      "column": "PhoneNumber",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithContacts",
+      "column": "PhoneNumberType",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithContacts",
+      "column": "EmailAddress",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithContacts",
+      "column": "EmailPromotion",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithDemographics",
+      "column": "BusinessEntityID",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithDemographics",
+      "column": "Name",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithDemographics",
+      "column": "AnnualSales",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithDemographics",
+      "column": "AnnualRevenue",
+      "type": "money"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithDemographics",
+      "column": "BankName",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithDemographics",
+      "column": "BusinessType",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithDemographics",
+      "column": "YearOpened",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithDemographics",
+      "column": "Specialty",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithDemographics",
+      "column": "SquareFeet",
+      "type": "int"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithDemographics",
+      "column": "Brands",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithDemographics",
+      "column": "Internet",
+      "type": "nvarchar"
+    },
+    {
+      "schema": "Sales",
+      "table": "vStoreWithDemographics",
+      "column": "NumberEmployees",
+      "type": "int"
+    }
+  ],
+  "views": [
+    {
+      "schema": "HumanResources",
+      "view": "vEmployee",
+      "definition": "\r\nCREATE VIEW [HumanResources].[vEmployee] \r\nAS \r\nSELECT \r\n    e.[BusinessEntityID]\r\n    ,p.[Title]\r\n    ,p.[FirstName]\r\n    ,p.[MiddleName]\r\n    ,p.[LastName]\r\n    ,p.[Suffix]\r\n    ,e.[JobTitle]  \r\n    ,pp.[PhoneNumber]\r\n    ,pnt.[Name] AS [PhoneNumberType]\r\n    ,ea.[EmailAddress]\r\n    ,p.[EmailPromotion]\r\n    ,a.[AddressLine1]\r\n    ,a.[AddressLine2]\r\n    ,a.[City]\r\n    ,sp.[Name] AS [StateProvinceName] \r\n    ,a.[PostalCode]\r\n    ,cr.[Name] AS [CountryRegionName] \r\n    ,p.[AdditionalContactInfo]\r\nFROM [HumanResources].[Employee] e\r\n\tINNER JOIN [Person].[Person] p\r\n\tON p.[BusinessEntityID] = e.[BusinessEntityID]\r\n    INNER JOIN [Person].[BusinessEntityAddress] bea \r\n    ON bea.[BusinessEntityID] = e.[BusinessEntityID] \r\n    INNER JOIN [Person].[Address] a \r\n    ON a.[AddressID] = bea.[AddressID]\r\n    INNER JOIN [Person].[StateProvince] sp \r\n    ON sp.[StateProvinceID] = a.[StateProvinceID]\r\n    INNER JOIN [Person].[CountryRegion] cr \r\n    ON cr.[CountryRegionCode] = sp.[CountryRegionCode]\r\n    LEFT OUTER JOIN [Person].[PersonPhone] pp\r\n    ON pp.BusinessEntityID = p.[BusinessEntityID]\r\n    LEFT OUTER JOIN [Person].[PhoneNumberType] pnt\r\n    ON pp.[PhoneNumberTypeID] = pnt.[PhoneNumberTypeID]\r\n    LEFT OUTER JOIN [Person].[EmailAddress] ea\r\n    ON p.[BusinessEntityID] = ea.[BusinessEntityID];\r\n"
+    },
+    {
+      "schema": "Sales",
+      "view": "vIndividualCustomer",
+      "definition": "\r\nCREATE VIEW [Sales].[vIndividualCustomer] \r\nAS \r\nSELECT \r\n    p.[BusinessEntityID]\r\n    ,p.[Title]\r\n    ,p.[FirstName]\r\n    ,p.[MiddleName]\r\n    ,p.[LastName]\r\n    ,p.[Suffix]\r\n    ,pp.[PhoneNumber]\r\n\t,pnt.[Name] AS [PhoneNumberType]\r\n    ,ea.[EmailAddress]\r\n    ,p.[EmailPromotion]\r\n    ,at.[Name] AS [AddressType]\r\n    ,a.[AddressLine1]\r\n    ,a.[AddressLine2]\r\n    ,a.[City]\r\n    ,[StateProvinceName] = sp.[Name]\r\n    ,a.[PostalCode]\r\n    ,[CountryRegionName] = cr.[Name]\r\n    ,p.[Demographics]\r\nFROM [Person].[Person] p\r\n    INNER JOIN [Person].[BusinessEntityAddress] bea \r\n    ON bea.[BusinessEntityID] = p.[BusinessEntityID] \r\n    INNER JOIN [Person].[Address] a \r\n    ON a.[AddressID] = bea.[AddressID]\r\n    INNER JOIN [Person].[StateProvince] sp \r\n    ON sp.[StateProvinceID] = a.[StateProvinceID]\r\n    INNER JOIN [Person].[CountryRegion] cr \r\n    ON cr.[CountryRegionCode] = sp.[CountryRegionCode]\r\n    INNER JOIN [Person].[AddressType] at \r\n    ON at.[AddressTypeID] = bea.[AddressTypeID]\r\n\tINNER JOIN [Sales].[Customer] c\r\n\tON c.[PersonID] = p.[BusinessEntityID]\r\n\tLEFT OUTER JOIN [Person].[EmailAddress] ea\r\n\tON ea.[BusinessEntityID] = p.[BusinessEntityID]\r\n\tLEFT OUTER JOIN [Person].[PersonPhone] pp\r\n\tON pp.[BusinessEntityID] = p.[BusinessEntityID]\r\n\tLEFT OUTER JOIN [Person].[PhoneNumberType] pnt\r\n\tON pnt.[PhoneNumberTypeID] = pp.[PhoneNumberTypeID]\r\nWHERE c.StoreID IS NULL;\r\n"
+    }
+  ],
+  "procedures": [
+    {
+      "schema": "dbo",
+      "procedure": "uspGetBillOfMaterials",
+      "definition": "\r\nCREATE PROCEDURE [dbo].[uspGetBillOfMaterials]\r\n    @StartProductID [int],\r\n    @CheckDate [datetime]\r\nAS\r\nBEGIN\r\n    SET NOCOUNT ON;\r\n\r\n    -- Use recursive query to generate a multi-level Bill of Material (i.e. all level 1 \r\n    -- components of a level 0 assembly, all level 2 components of a level 1 assembly)\r\n    -- The CheckDate eliminates any components that are no longer used in the product on this date.\r\n    WITH [BOM_cte]([ProductAssemblyID], [ComponentID], [ComponentDesc], [PerAssemblyQty], [StandardCost], [ListPrice], [BOMLevel], [RecursionLevel]) -- CTE name and columns\r\n    AS (\r\n        SELECT b.[ProductAssemblyID], b.[ComponentID], p.[Name], b.[PerAssemblyQty], p.[StandardCost], p.[ListPrice], b.[BOMLevel], 0 -- Get the initial list of components for the bike assembly\r\n        FROM [Production].[BillOfMaterials] b\r\n            INNER JOIN [Production].[Product] p \r\n            ON b.[ComponentID] = p.[ProductID] \r\n        WHERE b.[ProductAssemblyID] = @StartProductID \r\n            AND @CheckDate >= b.[StartDate] \r\n            AND @CheckDate <= ISNULL(b.[EndDate], @CheckDate)\r\n        UNION ALL\r\n        SELECT b.[ProductAssemblyID], b.[ComponentID], p.[Name], b.[PerAssemblyQty], p.[StandardCost], p.[ListPrice], b.[BOMLevel], [RecursionLevel] + 1 -- Join recursive member to anchor\r\n        FROM [BOM_cte] cte\r\n            INNER JOIN [Production].[BillOfMaterials] b \r\n            ON b.[ProductAssemblyID] = cte.[ComponentID]\r\n            INNER JOIN [Production].[Product] p \r\n            ON b.[ComponentID] = p.[ProductID] \r\n        WHERE @CheckDate >= b.[StartDate] \r\n            AND @CheckDate <= ISNULL(b.[EndDate], @CheckDate)\r\n        )\r\n    -- Outer select from the CTE\r\n    SELECT b.[ProductAssemblyID], b.[ComponentID], b.[ComponentDesc], SUM(b.[PerAssemblyQty]) AS [TotalQuantity] , b.[StandardCost], b.[ListPrice], b.[BOMLevel], b.[RecursionLevel]\r\n    FROM [BOM_cte] b\r\n    GROUP BY b.[ComponentID], b.[ComponentDesc], b.[ProductAssemblyID], b.[BOMLevel], b.[RecursionLevel], b.[StandardCost], b.[ListPrice]\r\n    ORDER BY b.[BOMLevel], b.[ProductAssemblyID], b.[ComponentID]\r\n    OPTION (MAXRECURSION 25) \r\nEND;\r\n"
+    },
+    {
+      "schema": "dbo",
+      "procedure": "uspGetEmployeeManagers",
+      "definition": "\r\nCREATE PROCEDURE [dbo].[uspGetEmployeeManagers]\r\n    @BusinessEntityID [int]\r\nAS\r\nBEGIN\r\n    SET NOCOUNT ON;\r\n\r\n    -- Use recursive query to list out all Employees required for a particular Manager\r\n    WITH [EMP_cte]([BusinessEntityID], [OrganizationNode], [FirstName], [LastName], [JobTitle], [RecursionLevel]) -- CTE name and columns\r\n    AS (\r\n        SELECT e.[BusinessEntityID], e.[OrganizationNode], p.[FirstName], p.[LastName], e.[JobTitle], 0 -- Get the initial Employee\r\n        FROM [HumanResources].[Employee] e \r\n\t\t\tINNER JOIN [Person].[Person] as p\r\n\t\t\tON p.[BusinessEntityID] = e.[BusinessEntityID]\r\n        WHERE e.[BusinessEntityID] = @BusinessEntityID\r\n        UNION ALL\r\n        SELECT e.[BusinessEntityID], e.[OrganizationNode], p.[FirstName], p.[LastName], e.[JobTitle], [RecursionLevel] + 1 -- Join recursive member to anchor\r\n        FROM [HumanResources].[Employee] e \r\n            INNER JOIN [EMP_cte]\r\n            ON e.[OrganizationNode] = [EMP_cte].[OrganizationNode].GetAncestor(1)\r\n            INNER JOIN [Person].[Person] p \r\n            ON p.[BusinessEntityID] = e.[BusinessEntityID]\r\n    )\r\n    -- Join back to Employee to return the manager name \r\n    SELECT [EMP_cte].[RecursionLevel], [EMP_cte].[BusinessEntityID], [EMP_cte].[FirstName], [EMP_cte].[LastName], \r\n        [EMP_cte].[OrganizationNode].ToString() AS [OrganizationNode], p.[FirstName] AS 'ManagerFirstName', p.[LastName] AS 'ManagerLastName'  -- Outer select from the CTE\r\n    FROM [EMP_cte] \r\n        INNER JOIN [HumanResources].[Employee] e \r\n        ON [EMP_cte].[OrganizationNode].GetAncestor(1) = e.[OrganizationNode]\r\n        INNER JOIN [Person].[Person] p \r\n        ON p.[BusinessEntityID] = e.[BusinessEntityID]\r\n    ORDER BY [RecursionLevel], [EMP_cte].[OrganizationNode].ToString()\r\n    OPTION (MAXRECURSION 25) \r\nEND;\r\n"
+    },
+    {
+      "schema": "dbo",
+      "procedure": "uspGetManagerEmployees",
+      "definition": "\r\nCREATE PROCEDURE [dbo].[uspGetManagerEmployees]\r\n    @BusinessEntityID [int]\r\nAS\r\nBEGIN\r\n    SET NOCOUNT ON;\r\n\r\n    -- Use recursive query to list out all Employees required for a particular Manager\r\n    WITH [EMP_cte]([BusinessEntityID], [OrganizationNode], [FirstName], [LastName], [RecursionLevel]) -- CTE name and columns\r\n    AS (\r\n        SELECT e.[BusinessEntityID], e.[OrganizationNode], p.[FirstName], p.[LastName], 0 -- Get the initial list of Employees for Manager n\r\n        FROM [HumanResources].[Employee] e \r\n\t\t\tINNER JOIN [Person].[Person] p \r\n\t\t\tON p.[BusinessEntityID] = e.[BusinessEntityID]\r\n        WHERE e.[BusinessEntityID] = @BusinessEntityID\r\n        UNION ALL\r\n        SELECT e.[BusinessEntityID], e.[OrganizationNode], p.[FirstName], p.[LastName], [RecursionLevel] + 1 -- Join recursive member to anchor\r\n        FROM [HumanResources].[Employee] e \r\n            INNER JOIN [EMP_cte]\r\n            ON e.[OrganizationNode].GetAncestor(1) = [EMP_cte].[OrganizationNode]\r\n\t\t\tINNER JOIN [Person].[Person] p \r\n\t\t\tON p.[BusinessEntityID] = e.[BusinessEntityID]\r\n        )\r\n    -- Join back to Employee to return the manager name \r\n    SELECT [EMP_cte].[RecursionLevel], [EMP_cte].[OrganizationNode].ToString() as [OrganizationNode], p.[FirstName] AS 'ManagerFirstName', p.[LastName] AS 'ManagerLastName',\r\n        [EMP_cte].[BusinessEntityID], [EMP_cte].[FirstName], [EMP_cte].[LastName] -- Outer select from the CTE\r\n    FROM [EMP_cte] \r\n        INNER JOIN [HumanResources].[Employee] e \r\n        ON [EMP_cte].[OrganizationNode].GetAncestor(1) = e.[OrganizationNode]\r\n\t\t\tINNER JOIN [Person].[Person] p \r\n\t\t\tON p.[BusinessEntityID] = e.[BusinessEntityID]\r\n    ORDER BY [RecursionLevel], [EMP_cte].[OrganizationNode].ToString()\r\n    OPTION (MAXRECURSION 25) \r\nEND;\r\n"
+    },
+    {
+      "schema": "dbo",
+      "procedure": "uspGetWhereUsedProductID",
+      "definition": "\r\nCREATE PROCEDURE [dbo].[uspGetWhereUsedProductID]\r\n    @StartProductID [int],\r\n    @CheckDate [datetime]\r\nAS\r\nBEGIN\r\n    SET NOCOUNT ON;\r\n\r\n    --Use recursive query to generate a multi-level Bill of Material (i.e. all level 1 components of a level 0 assembly, all level 2 components of a level 1 assembly)\r\n    WITH [BOM_cte]([ProductAssemblyID], [ComponentID], [ComponentDesc], [PerAssemblyQty], [StandardCost], [ListPrice], [BOMLevel], [RecursionLevel]) -- CTE name and columns\r\n    AS (\r\n        SELECT b.[ProductAssemblyID], b.[ComponentID], p.[Name], b.[PerAssemblyQty], p.[StandardCost], p.[ListPrice], b.[BOMLevel], 0 -- Get the initial list of components for the bike assembly\r\n        FROM [Production].[BillOfMaterials] b\r\n            INNER JOIN [Production].[Product] p \r\n            ON b.[ProductAssemblyID] = p.[ProductID] \r\n        WHERE b.[ComponentID] = @StartProductID \r\n            AND @CheckDate >= b.[StartDate] \r\n            AND @CheckDate <= ISNULL(b.[EndDate], @CheckDate)\r\n        UNION ALL\r\n        SELECT b.[ProductAssemblyID], b.[ComponentID], p.[Name], b.[PerAssemblyQty], p.[StandardCost], p.[ListPrice], b.[BOMLevel], [RecursionLevel] + 1 -- Join recursive member to anchor\r\n        FROM [BOM_cte] cte\r\n            INNER JOIN [Production].[BillOfMaterials] b \r\n            ON cte.[ProductAssemblyID] = b.[ComponentID]\r\n            INNER JOIN [Production].[Product] p \r\n            ON b.[ProductAssemblyID] = p.[ProductID] \r\n        WHERE @CheckDate >= b.[StartDate] \r\n            AND @CheckDate <= ISNULL(b.[EndDate], @CheckDate)\r\n        )\r\n    -- Outer select from the CTE\r\n    SELECT b.[ProductAssemblyID], b.[ComponentID], b.[ComponentDesc], SUM(b.[PerAssemblyQty]) AS [TotalQuantity] , b.[StandardCost], b.[ListPrice], b.[BOMLevel], b.[RecursionLevel]\r\n    FROM [BOM_cte] b\r\n    GROUP BY b.[ComponentID], b.[ComponentDesc], b.[ProductAssemblyID], b.[BOMLevel], b.[RecursionLevel], b.[StandardCost], b.[ListPrice]\r\n    ORDER BY b.[BOMLevel], b.[ProductAssemblyID], b.[ComponentID]\r\n    OPTION (MAXRECURSION 25) \r\nEND;\r\n"
+    },
+    {
+      "schema": "HumanResources",
+      "procedure": "uspUpdateEmployeeHireInfo",
+      "definition": "\r\nCREATE PROCEDURE [HumanResources].[uspUpdateEmployeeHireInfo]\r\n    @BusinessEntityID [int], \r\n    @JobTitle [nvarchar](50), \r\n    @HireDate [datetime], \r\n    @RateChangeDate [datetime], \r\n    @Rate [money], \r\n    @PayFrequency [tinyint], \r\n    @CurrentFlag [dbo].[Flag] \r\nWITH EXECUTE AS CALLER\r\nAS\r\nBEGIN\r\n    SET NOCOUNT ON;\r\n\r\n    BEGIN TRY\r\n        BEGIN TRANSACTION;\r\n\r\n        UPDATE [HumanResources].[Employee] \r\n        SET [JobTitle] = @JobTitle \r\n            ,[HireDate] = @HireDate \r\n            ,[CurrentFlag] = @CurrentFlag \r\n        WHERE [BusinessEntityID] = @BusinessEntityID;\r\n\r\n        INSERT INTO [HumanResources].[EmployeePayHistory] \r\n            ([BusinessEntityID]\r\n            ,[RateChangeDate]\r\n            ,[Rate]\r\n            ,[PayFrequency]) \r\n        VALUES (@BusinessEntityID, @RateChangeDate, @Rate, @PayFrequency);\r\n\r\n        COMMIT TRANSACTION;\r\n    END TRY\r\n    BEGIN CATCH\r\n        -- Rollback any active or uncommittable transactions before\r\n        -- inserting information in the ErrorLog\r\n        IF @@TRANCOUNT > 0\r\n        BEGIN\r\n            ROLLBACK TRANSACTION;\r\n        END\r\n\r\n        EXECUTE [dbo].[uspLogError];\r\n    END CATCH;\r\nEND;\r\n"
+    },
+    {
+      "schema": "HumanResources",
+      "procedure": "uspUpdateEmployeeLogin",
+      "definition": "\r\nCREATE PROCEDURE [HumanResources].[uspUpdateEmployeeLogin]\r\n    @BusinessEntityID [int], \r\n    @OrganizationNode [hierarchyid],\r\n    @LoginID [nvarchar](256),\r\n    @JobTitle [nvarchar](50),\r\n    @HireDate [datetime],\r\n    @CurrentFlag [dbo].[Flag]\r\nWITH EXECUTE AS CALLER\r\nAS\r\nBEGIN\r\n    SET NOCOUNT ON;\r\n\r\n    BEGIN TRY\r\n        UPDATE [HumanResources].[Employee] \r\n        SET [OrganizationNode] = @OrganizationNode \r\n            ,[LoginID] = @LoginID \r\n            ,[JobTitle] = @JobTitle \r\n            ,[HireDate] = @HireDate \r\n            ,[CurrentFlag] = @CurrentFlag \r\n        WHERE [BusinessEntityID] = @BusinessEntityID;\r\n    END TRY\r\n    BEGIN CATCH\r\n        EXECUTE [dbo].[uspLogError];\r\n    END CATCH;\r\nEND;\r\n"
+    },
+    {
+      "schema": "dbo",
+      "procedure": "uspPrintError",
+      "definition": "\r\n-- uspPrintError prints error information about the error that caused \r\n-- execution to jump to the CATCH block of a TRY...CATCH construct. \r\n-- Should be executed from within the scope of a CATCH block otherwise \r\n-- it will return without printing any error information.\r\nCREATE PROCEDURE [dbo].[uspPrintError] \r\nAS\r\nBEGIN\r\n    SET NOCOUNT ON;\r\n\r\n    -- Print error information. \r\n    PRINT 'Error ' + CONVERT(varchar(50), ERROR_NUMBER()) +\r\n          ', Severity ' + CONVERT(varchar(5), ERROR_SEVERITY()) +\r\n          ', State ' + CONVERT(varchar(5), ERROR_STATE()) + \r\n          ', Procedure ' + ISNULL(ERROR_PROCEDURE(), '-') + \r\n          ', Line ' + CONVERT(varchar(5), ERROR_LINE());\r\n    PRINT ERROR_MESSAGE();\r\nEND;\r\n"
+    },
+    {
+      "schema": "HumanResources",
+      "procedure": "uspUpdateEmployeePersonalInfo",
+      "definition": "\r\nCREATE PROCEDURE [HumanResources].[uspUpdateEmployeePersonalInfo]\r\n    @BusinessEntityID [int], \r\n    @NationalIDNumber [nvarchar](15), \r\n    @BirthDate [datetime], \r\n    @MaritalStatus [nchar](1), \r\n    @Gender [nchar](1)\r\nWITH EXECUTE AS CALLER\r\nAS\r\nBEGIN\r\n    SET NOCOUNT ON;\r\n\r\n    BEGIN TRY\r\n        UPDATE [HumanResources].[Employee] \r\n        SET [NationalIDNumber] = @NationalIDNumber \r\n            ,[BirthDate] = @BirthDate \r\n            ,[MaritalStatus] = @MaritalStatus \r\n            ,[Gender] = @Gender \r\n        WHERE [BusinessEntityID] = @BusinessEntityID;\r\n    END TRY\r\n    BEGIN CATCH\r\n        EXECUTE [dbo].[uspLogError];\r\n    END CATCH;\r\nEND;\r\n"
+    },
+    {
+      "schema": "dbo",
+      "procedure": "uspLogError",
+      "definition": "\r\n-- uspLogError logs error information in the ErrorLog table about the \r\n-- error that caused execution to jump to the CATCH block of a \r\n-- TRY...CATCH construct. This should be executed from within the scope \r\n-- of a CATCH block otherwise it will return without inserting error \r\n-- information. \r\nCREATE PROCEDURE [dbo].[uspLogError] \r\n    @ErrorLogID [int] = 0 OUTPUT -- contains the ErrorLogID of the row inserted\r\nAS                               -- by uspLogError in the ErrorLog table\r\nBEGIN\r\n    SET NOCOUNT ON;\r\n\r\n    -- Output parameter value of 0 indicates that error \r\n    -- information was not logged\r\n    SET @ErrorLogID = 0;\r\n\r\n    BEGIN TRY\r\n        -- Return if there is no error information to log\r\n        IF ERROR_NUMBER() IS NULL\r\n            RETURN;\r\n\r\n        -- Return if inside an uncommittable transaction.\r\n        -- Data insertion/modification is not allowed when \r\n        -- a transaction is in an uncommittable state.\r\n        IF XACT_STATE() = -1\r\n        BEGIN\r\n            PRINT 'Cannot log error since the current transaction is in an uncommittable state. ' \r\n                + 'Rollback the transaction before executing uspLogError in order to successfully log error information.';\r\n            RETURN;\r\n        END\r\n\r\n        INSERT [dbo].[ErrorLog] \r\n            (\r\n            [UserName], \r\n            [ErrorNumber], \r\n            [ErrorSeverity], \r\n            [ErrorState], \r\n            [ErrorProcedure], \r\n            [ErrorLine], \r\n            [ErrorMessage]\r\n            ) \r\n        VALUES \r\n            (\r\n            CONVERT(sysname, CURRENT_USER), \r\n            ERROR_NUMBER(),\r\n            ERROR_SEVERITY(),\r\n            ERROR_STATE(),\r\n            ERROR_PROCEDURE(),\r\n            ERROR_LINE(),\r\n            ERROR_MESSAGE()\r\n            );\r\n\r\n        -- Pass back the ErrorLogID of the row inserted\r\n        SET @ErrorLogID = @@IDENTITY;\r\n    END TRY\r\n    BEGIN CATCH\r\n        PRINT 'An error occurred in stored procedure uspLogError: ';\r\n        EXECUTE [dbo].[uspPrintError];\r\n        RETURN -1;\r\n    END CATCH\r\nEND;\r\n"
+    },
+    {
+      "schema": "dbo",
+      "procedure": "uspSearchCandidateResumes",
+      "definition": "\r\n--A stored procedure which demonstrates integrated full text search\r\n\r\nCREATE PROCEDURE [dbo].[uspSearchCandidateResumes]\r\n    @searchString [nvarchar](1000),   \r\n    @useInflectional [bit]=0,\r\n    @useThesaurus [bit]=0,\r\n    @language[int]=0\r\n\r\n\r\nWITH EXECUTE AS CALLER\r\nAS\r\nBEGIN\r\n    SET NOCOUNT ON;\r\n\r\n      DECLARE @string nvarchar(1050)\r\n      --setting the lcid to the default instance LCID if needed\r\n      IF @language = NULL OR @language = 0 \r\n      BEGIN \r\n            SELECT @language =CONVERT(int, serverproperty('lcid'))  \r\n      END\r\n      \r\n\r\n            --FREETEXTTABLE case as inflectional and Thesaurus were required\r\n      IF @useThesaurus = 1 AND @useInflectional = 1  \r\n        BEGIN\r\n                  SELECT FT_TBL.[JobCandidateID], KEY_TBL.[RANK] FROM [HumanResources].[JobCandidate] AS FT_TBL \r\n                        INNER JOIN FREETEXTTABLE([HumanResources].[JobCandidate],*, @searchString,LANGUAGE @language) AS KEY_TBL\r\n                   ON  FT_TBL.[JobCandidateID] =KEY_TBL.[KEY]\r\n            END\r\n\r\n      ELSE IF @useThesaurus = 1\r\n            BEGIN\r\n                  SELECT @string ='FORMSOF(THESAURUS,\"'+@searchString +'\"'+')'      \r\n                  SELECT FT_TBL.[JobCandidateID], KEY_TBL.[RANK] FROM [HumanResources].[JobCandidate] AS FT_TBL \r\n                        INNER JOIN CONTAINSTABLE([HumanResources].[JobCandidate],*, @string,LANGUAGE @language) AS KEY_TBL\r\n                   ON  FT_TBL.[JobCandidateID] =KEY_TBL.[KEY]\r\n        END\r\n\r\n      ELSE IF @useInflectional = 1\r\n            BEGIN\r\n                  SELECT @string ='FORMSOF(INFLECTIONAL,\"'+@searchString +'\"'+')'\r\n                  SELECT FT_TBL.[JobCandidateID], KEY_TBL.[RANK] FROM [HumanResources].[JobCandidate] AS FT_TBL \r\n                        INNER JOIN CONTAINSTABLE([HumanResources].[JobCandidate],*, @string,LANGUAGE @language) AS KEY_TBL\r\n                   ON  FT_TBL.[JobCandidateID] =KEY_TBL.[KEY]\r\n        END\r\n  \r\n      ELSE --base case, plain CONTAINSTABLE\r\n            BEGIN\r\n                  SELECT @string='\"'+@searchString +'\"'\r\n                  SELECT FT_TBL.[JobCandidateID],KEY_TBL.[RANK] FROM [HumanResources].[JobCandidate] AS FT_TBL \r\n                        INNER JOIN CONTAINSTABLE([HumanResources].[JobCandidate],*,@string,LANGUAGE @language) AS KEY_TBL\r\n                   ON  FT_TBL.[JobCandidateID] =KEY_TBL.[KEY]\r\n            END\r\n\r\nEND;\r\n"
+    }
+  ]
+}

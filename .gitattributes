@@ -1,0 +1,2 @@
+*.gdmp filter=lfs diff=lfs merge=lfs -text
+*.bak filter=lfs diff=lfs merge=lfs -text
