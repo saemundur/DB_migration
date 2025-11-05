@@ -1,0 +1,6 @@
+# SQL Server dumps and large binaries
+*.gdmp
+*.dmp
+*.mdmp
+ore.sqlservr.*/
+core.sqlservr.*
